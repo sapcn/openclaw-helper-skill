@@ -1,0 +1,17 @@
+{
+  "name": "openclaw-helper",
+  "version": "1.0.0",
+  "description": "A Claude Code Skill that helps you understand and use the OpenClaw project - a self-hosted personal AI assistant.",
+  "author": {
+    "name": "sapcn"
+  },
+  "repository": "https://github.com/sapcn/openclaw-helper-skill",
+  "license": "MIT",
+  "keywords": [
+    "openclaw",
+    "ai-assistant",
+    "claude-code",
+    "skill"
+  ],
+  "platforms": ["macos", "windows", "linux"]
+}
